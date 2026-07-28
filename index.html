@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha Galeria — teste de URL</title>
+  <style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg,#edf7f8,#d9f0f2);
+    color:#163a40;
+    padding:40px 20px;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+}
+
+h1{
+    font-size:42px;
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.sub{
+    text-align:center;
+    color:#587476;
+    font-size:18px;
+    margin-bottom:40px;
+}
+
+.galeria{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+}
+
+.legenda{
+    padding:16px;
+    background:#0b7b87;
+    color:white;
+    font-weight:bold;
+    text-align:center;
+    font-size:14px;
+    letter-spacing:.5px;
+}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Minha Galeria de Memes</h1>
+    <p class="sub">Estes são alguns memes muito bons para você mostrar a um adolescente</p>
+
+    <div class="galeria">
+      <div class="card">
+        <img src="https://res.cloudinary.com/gelkfp5r/image/upload/e_grayscale/mbappe_ditador.jpg" alt="imagem preto e branco">
+        <div class="legenda">e_grayscale (preto e branco)</div>
+      </div>
+
+      <div class="card">
+        <img src="https://res.cloudinary.com/gelkfp5r/image/upload/w_150/8e6f9706693bc6b1cf46835dacdc5ff7_betfbp.jpg" alt="imagem pequena">
+        <div class="legenda">w_150 (pequena)</div>
+      </div>
+
+      <div class="card">
+        <img src="https://res.cloudinary.com/gelkfp5r/image/upload/w_500/jailson_mendes.jpg" alt="imagem quadrada">
+        <div class="card">
+          <img src="" alt="imagem grande">
+          <div class="legenda">w_500 (grande)</div>
+        </div>
+  </div>
+</body>
+</html>
